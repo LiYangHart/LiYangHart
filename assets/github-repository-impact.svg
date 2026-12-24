@@ -13,9 +13,9 @@
   </title>
 
   <desc id="desc">
-    3,484 total GitHub stars:
-    1,356 personal stars,
-    2,123 OC2 Lab stars,
+    3,487 total GitHub stars:
+    1,357 personal stars,
+    2,125 OC2 Lab stars,
     and 5 ANTS Lab stars.
   </desc>
 
@@ -98,7 +98,7 @@
     y="91"
     text-anchor="middle"
     class="total"
-  >3,484 Total Stars</text>
+  >3,487 Total Stars</text>
 
 
   <!-- Divider -->
@@ -126,7 +126,7 @@
     y="143"
     text-anchor="end"
     class="value"
-  >1,356</text>
+  >1,357</text>
 
 
   <!-- OC2 Lab -->
@@ -142,7 +142,7 @@
     y="172"
     text-anchor="end"
     class="value"
-  >2,123</text>
+  >2,125</text>
 
 
   <!-- ANTS Lab -->
